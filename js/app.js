@@ -35,12 +35,22 @@
   let favs = store.get('hk-favs', []);
 
   // ---------- Danh sách bệnh ----------
+  // Bài nhạy cảm (cả chuyên khoa có nc, hoặc từng bài có nc) không hiện trong
+  // danh sách chung và kết quả tìm kiếm chung; chỉ hiện khi mở đúng chuyên khoa.
+  const isPrivate = d => Boolean(d.nc || catOf(d.c).nc);
+
+  // Trả về { list, hidden }: hidden là các bài nhạy cảm phù hợp nhưng bị ẩn.
   function filtered(cat) {
+    const all = matches(cat);
+    if (cat) return { list: all, hidden: [] };
+    return { list: all.filter(d => !isPrivate(d)), hidden: all.filter(isPrivate) };
+  }
+
+  function matches(cat) {
     const q = fold(state.q.trim());
     let rows = index;
     if (cat) rows = rows.filter(r => r.d.c === cat);
-    if (state.age === 't') rows = rows.filter(r => r.d.a.includes('t'));
-    if (state.age === 'l') rows = rows.filter(r => r.d.a.includes('l'));
+    rows = rows.filter(r => ageOk(r.d));
     if (!q) return rows.map(r => r.d);
     const words = q.split(/\s+/);
     return rows
@@ -75,28 +85,60 @@
   }
   addEventListener('claude:export', e => e.detail?.setRows?.('#list', exportRows));
 
+  const AGE_CHIP = { all: 'Tất cả', t: 'Trẻ em', l: 'Người lớn' };
+  const ageOk = d => state.age === 'all' || d.a.includes(state.age);
+
+  // Số bài sẽ hiện nếu chọn nhóm tuổi v, với cùng chuyên khoa và từ khoá đang có.
+  function countFor(v, cat) {
+    const keep = state.age;
+    state.age = v;
+    const n = filtered(cat).list.length;
+    state.age = keep;
+    return n;
+  }
+
   function renderHome(cat) {
-    const list = filtered(cat);
+    // Mở một chuyên khoa không có bài cho nhóm tuổi đang lọc: bỏ lọc tuổi thay vì hiện trang trống.
+    if (cat && state.age !== 'all' && !state.q.trim() && !countFor(state.age, cat)) state.age = 'all';
+    const { list, hidden } = filtered(cat);
     setExport(list);
     const c = cat ? catOf(cat) : null;
     const favList = favs.map(byId).filter(Boolean);
-    const ageChip = (v, label) => `<button class="chip" data-age="${v}" aria-pressed="${state.age === v}">${label}</button>`;
     const searching = state.q.trim().length > 0;
+    const ageChip = v => {
+      const n = countFor(v, cat);
+      return `<button class="chip" data-age="${v}" aria-pressed="${state.age === v}"${n || state.age === v ? '' : ' disabled'}>${AGE_CHIP[v]} <span class="n">${n}</span></button>`;
+    };
+    const ageLabel = state.age === 'all' ? '' : ` · ${AGE_CHIP[state.age]}`;
+    const title = searching ? `Kết quả cho “${esc(state.q.trim())}”` : (c ? esc(c.n) : 'Tất cả bệnh') + ageLabel;
 
     view.innerHTML = `
       ${!searching && !cat ? `<a class="sos-strip" href="#khan-cap"><div><b>Dấu hiệu cần đi viện ngay</b><br><span>Danh sách cảnh báo cho trẻ em và người lớn, số điện thoại khẩn cấp</span></div><strong>115</strong></a>` : ''}
+      ${cat ? `<a class="back" href="#tra-cuu">${icon.back}Tất cả chuyên khoa</a>` : ''}
       <div class="chips" role="group" aria-label="Đối tượng">
-        ${ageChip('all', 'Tất cả')}${ageChip('t', 'Trẻ em')}${ageChip('l', 'Người lớn')}
+        ${ageChip('all')}${ageChip('t')}${ageChip('l')}
       </div>
-      ${!searching ? `<div class="sec-title"><h3>Chuyên khoa</h3>${cat ? '<a href="#tra-cuu" class="back">Bỏ lọc</a>' : `<span>${D.length} bài</span>`}</div>
+      ${!searching && !cat ? `<div class="sec-title"><h3>Chuyên khoa</h3><span>${D.filter(ageOk).length} bài${ageLabel}</span></div>
       <div class="cats">${CATS.map(k => {
-        const n = D.filter(d => d.c === k.id).length;
-        return `<a class="cat" style="--c:${k.col}" href="#k-${k.id}" aria-current="${k.id === cat}">${esc(k.n)}<small>${n} bài</small></a>`;
+        // Chuyên khoa không có bài cho nhóm tuổi đang chọn thì ẩn hẳn.
+        const n = D.filter(d => d.c === k.id && ageOk(d)).length;
+        return n ? `<a class="cat" style="--c:${k.col}" href="#k-${k.id}">${esc(k.n)}<small>${n} bài</small></a>` : '';
       }).join('')}</div>` : ''}
       ${!searching && !cat && favList.length ? `<div class="sec-title"><h3>Đã lưu</h3><span>${favList.length} bài</span></div><ul class="list">${favList.map(itemHtml).join('')}</ul>` : ''}
-      <div class="sec-title"><h3>${searching ? `Kết quả cho “${esc(state.q.trim())}”` : c ? esc(c.n) : 'Tất cả bệnh'}</h3><span>${list.length} bài</span></div>
-      ${list.length ? `<ul class="list" id="list">${list.map(itemHtml).join('')}</ul>` : `<p class="empty" id="list">Không tìm thấy bài phù hợp. Thử từ khoá ngắn hơn, ví dụ “ho”, “sốt”, “ngứa”.</p>`}
+      <div class="sec-title"><h3>${title}</h3><span>${list.length} bài</span></div>
+      ${list.length ? `<ul class="list" id="list">${list.map(itemHtml).join('')}</ul>` : `<p class="empty" id="list">${searching ? 'Không tìm thấy bài phù hợp. Thử từ khoá ngắn hơn, ví dụ “ho”, “sốt”, “ngứa”.' : `Mục này chưa có bài cho nhóm ${AGE_CHIP[state.age].toLowerCase()}.`}</p>`}
+      ${hiddenHint(hidden, searching)}
     `;
+  }
+
+  // Chỉ báo số bài nhạy cảm bị ẩn theo từng chuyên khoa, không nêu tên bài.
+  function hiddenHint(hidden, searching) {
+    if (!hidden.length) return '';
+    const groups = CATS.map(k => [k, hidden.filter(d => d.c === k.id).length]).filter(g => g[1]);
+    return `<div class="hint">
+      <p>${searching ? `Có ${hidden.length} bài nhạy cảm phù hợp` : `${hidden.length} bài nhạy cảm`} được ẩn khỏi danh sách chung. Mở chuyên khoa để xem:</p>
+      <div class="rel">${groups.map(([k, n]) => `<a href="#k-${k.id}">${esc(k.n)} (${n})</a>`).join('')}</div>
+    </div>`;
   }
 
   // ---------- Chi tiết bệnh ----------

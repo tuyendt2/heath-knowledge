@@ -10,6 +10,8 @@
 //  md  thuốc và lưu ý dùng thuốc          er  cấp cứu ngay
 //  dr  đi khám sớm (trong 24–48 giờ)       pv  phòng ngừa
 //  nu  dinh dưỡng
+//  nc  true: bài nhạy cảm, ẩn khỏi danh sách và tìm kiếm chung, chỉ hiện trong chuyên khoa của nó
+// Chuyên khoa có nc: true thì mọi bài trong đó đều coi là nhạy cảm.
 window.HK = {
   cats: [
     { id: 'ho-hap', n: 'Hô hấp', col: '#2563eb' },
@@ -24,7 +26,7 @@ window.HK = {
     { id: 'than', n: 'Thận – Tiết niệu', col: '#0d9488' },
     { id: 'nhi', n: 'Nhi – Sơ sinh', col: '#f59e0b' },
     { id: 'rang', n: 'Răng miệng', col: '#0284c7' },
-    { id: 'phu', n: 'Sản phụ khoa', col: '#c026d3' }
+    { id: 'phu', n: 'Sản phụ khoa', col: '#c026d3', nc: true }
   ],
   d: [],
   add(list) { this.d.push(...list); }

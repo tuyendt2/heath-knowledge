@@ -144,7 +144,7 @@ HK.add([
   nu: []
 },
 {
-  id: 'tri', n: 'Bệnh trĩ', en: 'hemorrhoids, đi ngoài ra máu', c: 'tieu-hoa', a: 'l',
+  id: 'tri', n: 'Bệnh trĩ', en: 'hemorrhoids, đi ngoài ra máu', c: 'tieu-hoa', a: 'l', nc: true,
   s: 'Các đám tĩnh mạch ở hậu môn – trực tràng bị giãn, sa xuống, gây chảy máu và khó chịu. Rất phổ biến ở người trưởng thành, phụ nữ mang thai, người táo bón.',
   ca: ['Táo bón, rặn nhiều, ngồi lâu trên bồn cầu (đọc điện thoại), tiêu chảy kéo dài.', 'Mang thai, béo phì, ngồi hoặc đứng lâu, ít vận động, ăn ít chất xơ.'],
   me: 'Đệm hậu môn là mạng tĩnh mạch bình thường giúp kín hậu môn. Áp lực ổ bụng tăng kéo dài khi rặn làm mạch giãn, mô nâng đỡ lỏng lẻo, đệm hậu môn sa xuống, dễ chảy máu.',
