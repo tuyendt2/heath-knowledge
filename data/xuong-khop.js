@@ -1,0 +1,150 @@
+HK.add([
+{
+  id: 'thoai-hoa-khop-goi', n: 'Thoái hoá khớp gối', en: 'osteoarthritis, đau khớp gối, thoái hoá khớp', c: 'xuong', a: 'l',
+  s: 'Bệnh khớp phổ biến nhất ở người trên 50 tuổi: sụn khớp bị bào mòn dần, gây đau, cứng và giảm vận động. Không thể làm sụn mọc lại, nhưng tập luyện và giảm cân giúp giảm đau rõ rệt và trì hoãn phẫu thuật.',
+  ca: ['Tuổi, nữ giới (nhất là sau mãn kinh), di truyền.', 'Thừa cân: mỗi 1 kg cân nặng tăng thêm 3–4 kg lực lên khớp gối khi đi.', 'Chấn thương cũ (rách sụn chêm, đứt dây chằng), lệch trục chân (chân vòng kiềng), lao động nặng, ngồi xổm nhiều.', 'Yếu cơ đùi.'],
+  me: 'Sụn khớp không có mạch máu, nuôi dưỡng nhờ dịch khớp khi vận động. Tải trọng quá mức và lão hoá làm tế bào sụn giảm khả năng sửa chữa, sụn mỏng dần, nứt. Xương dưới sụn phản ứng tạo gai xương, màng hoạt dịch viêm gây tràn dịch. Đau là do xương dưới sụn, màng hoạt dịch và dây chằng (sụn không có dây thần kinh). Cơ tứ đầu đùi khoẻ giúp hấp thu lực, giảm tải cho khớp.',
+  sy: ['Đau khi vận động (đi lại, lên xuống cầu thang, đứng lên ngồi xuống), đỡ khi nghỉ.', 'Cứng khớp buổi sáng dưới 30 phút.', 'Lạo xạo khi cử động, sưng khớp, biến dạng khớp, hạn chế gấp duỗi.'],
+  dx: ['Viêm khớp dạng thấp: cứng khớp buổi sáng trên 1 giờ, sưng nhiều khớp nhỏ đối xứng.', 'Gút: sưng nóng đỏ đau dữ dội đột ngột.'],
+  ho: [
+    'Tập luyện là điều trị cốt lõi: tăng sức cơ đùi (duỗi gối khi ngồi, nâng chân thẳng khi nằm, đạp xe tại chỗ), bơi, đi bộ dưới nước, đi bộ trên mặt phẳng 30 phút/ngày.',
+    'Giảm cân: giảm 5–10% cân nặng giảm đau đáng kể.',
+    'Tránh ngồi xổm, quỳ, ngồi xếp bằng, leo cầu thang nhiều, mang vác nặng.',
+    'Chườm ấm khi đau cứng mạn tính; chườm lạnh 15–20 phút khi sưng nóng.',
+    'Dùng gậy ở tay bên đối diện với gối đau; giày đế mềm.'
+  ],
+  md: ['Paracetamol, NSAID bôi tại chỗ (diclofenac gel) là lựa chọn an toàn đầu tiên.', 'NSAID uống đợt ngắn khi đau nhiều; thận trọng ở người cao tuổi, bệnh dạ dày, thận, tim mạch.', 'Tiêm corticoid nội khớp tối đa 3–4 lần/năm; tiêm axit hyaluronic, PRP theo chỉ định.', 'Glucosamin, chondroitin bằng chứng còn hạn chế; không thay thế tập luyện.', 'Không dùng thuốc nam, thuốc bột không rõ nguồn gốc (thường trộn corticoid gây loãng xương, suy thượng thận).', 'Thay khớp khi thoái hoá nặng, đau ảnh hưởng nhiều sinh hoạt.'],
+  er: ['Khớp sưng nóng đỏ đau dữ dội kèm sốt (nghi nhiễm khuẩn khớp).', 'Bắp chân sưng đau, căng đỏ một bên (nghi huyết khối tĩnh mạch sâu).'],
+  dr: ['Đau tăng dần, khớp sưng tái diễn, kẹt khớp, khuỵu gối.'],
+  pv: ['Duy trì cân nặng hợp lý, tập luyện đều, tăng sức cơ, tránh chấn thương khi chơi thể thao, khởi động kỹ.'],
+  nu: ['Giảm cân bằng chế độ ăn cân đối, giảm tinh bột tinh chế, đồ ngọt.', 'Cá béo (omega-3), dầu ô liu, rau quả nhiều màu có tác dụng chống viêm.', 'Đủ canxi và vitamin D cho xương.', 'Nước hầm xương không chữa được thoái hoá khớp (collagen bị tiêu hoá thành axit amin), lại nhiều mỡ và muối.']
+},
+{
+  id: 'dau-lung-thoat-vi', n: 'Đau thắt lưng – Thoát vị đĩa đệm', en: 'low back pain, herniated disc, đau lưng, đau thần kinh toạ', c: 'xuong', a: 'l',
+  s: 'Đau thắt lưng ảnh hưởng 80% người trưởng thành ít nhất một lần trong đời. Hơn 90% là đau cơ học không đặc hiệu, tự cải thiện trong 4–6 tuần. Thoát vị đĩa đệm gây đau lan xuống chân (đau thần kinh toạ), phần lớn cũng cải thiện không cần mổ.',
+  ca: ['Tư thế sai: ngồi lâu, cúi khom, mang vác sai cách (cúi lưng thay vì gập gối).', 'Ít vận động, yếu cơ lưng bụng, thừa cân, hút thuốc.', 'Thoái hoá đĩa đệm theo tuổi; lao động nặng; căng thẳng.'],
+  me: 'Đĩa đệm gồm nhân nhầy ở giữa và vòng sợi bao quanh. Lực nén lặp lại khi cúi và nâng vật nặng làm vòng sợi rách, nhân nhầy thoát ra chèn ép rễ thần kinh và gây phản ứng viêm hoá học, dẫn đến đau lan theo đường đi của dây thần kinh toạ (mông, mặt sau đùi, cẳng chân). Phần nhân thoát vị thường tự teo nhỏ do được hệ miễn dịch hấp thu dần trong vài tháng.',
+  sy: ['Đau thắt lưng, co cứng cơ, đau tăng khi cúi, ngồi lâu, đỡ khi nằm.', 'Thoát vị: đau lan xuống mông, chân, tê bì, kiến bò, đau tăng khi ho, hắt hơi.'],
+  ho: [
+    'Duy trì vận động nhẹ nhàng trong khả năng; nằm nghỉ hoàn toàn trên 1–2 ngày làm chậm hồi phục.',
+    'Chườm nóng giúp giãn cơ; chườm lạnh trong 48 giờ đầu nếu mới chấn thương.',
+    'Tập bài tập tăng sức cơ lõi (cơ bụng, cơ lưng), giãn cơ khi hết đau cấp; bơi, đi bộ, yoga.',
+    'Ngồi đúng: lưng thẳng có tựa, màn hình ngang tầm mắt, đứng dậy đi lại mỗi 30–45 phút.',
+    'Nâng vật nặng: gập gối, giữ lưng thẳng, ôm vật sát người, không vừa nâng vừa xoay người.'
+  ],
+  md: ['Paracetamol, NSAID đợt ngắn, thuốc giãn cơ theo đơn.', 'Vật lý trị liệu theo hướng dẫn chuyên môn.', 'Thận trọng với nắn chỉnh cột sống không chuyên nghiệp, đặc biệt ở người loãng xương hoặc thoát vị nặng.'],
+  er: ['Rối loạn đại tiểu tiện (bí tiểu hoặc tiểu không tự chủ), tê vùng hậu môn, sinh dục (hội chứng chùm đuôi ngựa: mổ cấp cứu).', 'Yếu liệt chân tiến triển, bàn chân rủ.', 'Đau sau chấn thương mạnh (ngã cao, tai nạn).'],
+  dr: ['Đau kèm sốt, sụt cân không rõ lý do, tiền sử ung thư, đau tăng về đêm khi nghỉ.', 'Người trên 50 tuổi đau lưng lần đầu, người loãng xương.', 'Đau không đỡ sau 4–6 tuần.'],
+  pv: ['Vận động đều, giữ cân nặng hợp lý, tư thế làm việc đúng, ngủ trên nệm vừa phải (không quá mềm).'],
+  nu: ['Giảm cân nếu thừa cân; đủ canxi, vitamin D, đạm để duy trì xương và cơ.', 'Chế độ ăn chống viêm: rau quả, cá, hạt; hạn chế đồ ngọt, đồ chế biến sẵn.']
+},
+{
+  id: 'thoai-hoa-cot-song-co', n: 'Đau vai gáy – Thoái hoá cột sống cổ', en: 'neck pain, cervical spondylosis, đau cổ vai gáy', c: 'xuong', a: 'l',
+  s: 'Đau cổ vai gáy rất phổ biến ở dân văn phòng, người dùng điện thoại nhiều. Đa số do căng cơ tư thế; thoái hoá cột sống cổ có thể chèn ép rễ thần kinh gây tê tay.',
+  ca: ['Cúi đầu nhìn điện thoại, máy tính lâu (tư thế cổ rùa): cúi 60° tạo lực khoảng 27 kg lên cột sống cổ.', 'Gối quá cao hoặc thấp, nằm sai tư thế, ngồi điều hoà thổi thẳng vào gáy.', 'Thoái hoá theo tuổi, căng thẳng.'],
+  me: 'Tư thế cúi kéo dài làm các cơ gáy và cơ thang phải co liên tục, thiếu máu cục bộ, tích tụ chất chuyển hoá gây đau, co cứng. Đĩa đệm cổ thoái hoá, gai xương có thể hẹp lỗ tiếp hợp, chèn rễ thần kinh xuống tay.',
+  sy: ['Đau mỏi, cứng gáy, vai; hạn chế quay cổ; đau đầu vùng chẩm.', 'Chèn ép rễ: đau, tê lan xuống cánh tay, bàn tay.'],
+  ho: ['Đặt màn hình ngang tầm mắt, giơ điện thoại lên ngang mắt thay vì cúi.', 'Cứ 30–45 phút nghỉ, xoay cổ, nhún vai, ép cằm (kéo cằm vào trong).', 'Chườm ấm vùng gáy, xoa bóp nhẹ.', 'Gối cao vừa phải giữ cổ thẳng hàng với cột sống.', 'Tập bơi, yoga, bài tập tăng sức cơ cổ vai.'],
+  md: ['Thuốc giảm đau, giãn cơ đợt ngắn; vật lý trị liệu.', 'Tránh bẻ cổ mạnh, nắn chỉnh không chuyên nghiệp (nguy cơ tổn thương động mạch đốt sống).'],
+  er: ['Yếu tay chân, đi lại loạng choạng, rối loạn tiểu tiện (chèn ép tuỷ cổ).', 'Đau đầu dữ dội đột ngột, cứng gáy kèm sốt, nôn (loại trừ viêm màng não, xuất huyết não).'],
+  dr: ['Tê tay kéo dài, yếu tay, rơi đồ vật; đau không đỡ sau 2–4 tuần.'],
+  pv: ['Ergonomics đúng, nghỉ giải lao, vận động đều.'],
+  nu: ['Đủ canxi, vitamin D, magie (rau xanh, hạt, đậu); uống đủ nước.']
+},
+{
+  id: 'gut', n: 'Bệnh gút (Gout)', en: 'gout, axit uric cao, thống phong', c: 'xuong', a: 'l',
+  s: 'Viêm khớp do lắng đọng tinh thể urat khi axit uric máu cao kéo dài. Cơn gút cấp đau dữ dội, thường ở ngón chân cái, hay xảy ra ban đêm sau bữa nhậu. Điều trị hạ axit uric lâu dài giúp hết cơn và tan hạt tophi.',
+  ca: ['Thận thải axit uric kém (90% trường hợp), di truyền.', 'Ăn nhiều purin: nội tạng (gan, cật, lòng), thịt đỏ, hải sản (tôm, cua, cá cơm, cá mòi), nước dùng thịt đậm đặc.', 'Rượu bia (đặc biệt bia), đồ uống có đường fructose (nước ngọt, nước ép đóng hộp).', 'Thừa cân, tăng huyết áp, đái tháo đường, bệnh thận; thuốc lợi tiểu, aspirin liều thấp.'],
+  me: 'Axit uric là sản phẩm phân huỷ purin. Khi nồng độ trong máu vượt khoảng 6,8 mg/dl (khoảng 405 µmol/l), axit uric kết tinh thành tinh thể hình kim lắng đọng trong khớp, nhất là khớp ngoại vi có nhiệt độ thấp như ngón chân cái. Khi tinh thể bong ra, bạch cầu tấn công, kích hoạt phức hợp viêm (inflammasome) giải phóng IL-1 gây viêm cấp dữ dội. Lâu ngày tinh thể tích tụ thành hạt tophi, phá huỷ khớp và gây sỏi thận.',
+  sy: ['Cơn cấp: khớp sưng, nóng, đỏ, đau dữ dội đột ngột, thường về đêm, chạm nhẹ chăn cũng đau; hay ở ngón chân cái, cổ chân, gối.', 'Cơn tự hết sau 7–10 ngày, tái phát ngày càng dày nếu không điều trị.', 'Gút mạn: hạt tophi ở khớp, vành tai, khớp biến dạng.'],
+  ho: ['Cơn cấp: nghỉ ngơi, kê cao chân, chườm lạnh (đá bọc khăn) 20 phút nhiều lần/ngày.', 'Uống nhiều nước (trên 2 lít/ngày).', 'Dùng thuốc cắt cơn càng sớm càng tốt.', 'Giảm cân từ từ (giảm nhanh, nhịn đói làm tăng axit uric).'],
+  md: ['Cắt cơn: colchicin liều thấp, NSAID hoặc corticoid theo đơn.', 'Hạ axit uric lâu dài (allopurinol, febuxostat) khi có chỉ định, mục tiêu dưới 6 mg/dl (360 µmol/l); dùng liên tục, không ngừng khi hết đau.', 'Người gốc châu Á trước khi dùng allopurinol có thể cần xét nghiệm gen HLA-B*5801 (nguy cơ dị ứng da nặng).', 'Tránh thuốc nam, thuốc bột trị gút không rõ nguồn gốc (thường chứa corticoid).'],
+  er: ['Khớp sưng nóng đỏ kèm sốt cao, rét run (loại trừ nhiễm khuẩn khớp).', 'Đau quặn thắt lưng, tiểu máu (sỏi thận).', 'Phát ban, bong da, loét miệng sau khi bắt đầu allopurinol: ngừng thuốc và đến viện ngay.'],
+  dr: ['Cơn đau khớp lần đầu để chẩn đoán xác định; cơn tái phát từ 2 lần/năm.'],
+  pv: ['Duy trì cân nặng, hạn chế bia rượu, uống đủ nước, kiểm soát huyết áp, đường huyết.'],
+  nu: ['Hạn chế nhiều: nội tạng động vật, bia và rượu mạnh, nước ngọt có đường, nước ép đóng hộp.', 'Hạn chế vừa: thịt đỏ, hải sản; nên ăn khoảng 100–150 g thịt cá/ngày.', 'Nên ăn: rau xanh, trái cây ít ngọt, sữa ít béo (giúp thải axit uric), trứng, ngũ cốc.', 'Anh đào (cherry), cà phê, vitamin C có thể giúp giảm axit uric.', 'Rau giàu purin như nấm, măng tây, rau bina không làm tăng nguy cơ gút như thịt, không cần kiêng hoàn toàn.']
+},
+{
+  id: 'loang-xuong', n: 'Loãng xương', en: 'osteoporosis, giòn xương', c: 'xuong', a: 'l',
+  s: 'Xương giảm mật độ và chất lượng, dễ gãy dù chấn thương nhẹ. Bệnh thầm lặng, thường chỉ phát hiện khi đã gãy xương (cổ xương đùi, cột sống, cổ tay). Gãy cổ xương đùi ở người già có tỷ lệ tử vong trong năm đầu tới 20–30%.',
+  ca: ['Phụ nữ sau mãn kinh (thiếu estrogen), tuổi cao.', 'Thiếu canxi, vitamin D, ít vận động, gầy, hút thuốc, rượu bia.', 'Dùng corticoid kéo dài, cường giáp, đái tháo đường, viêm khớp dạng thấp.'],
+  me: 'Xương liên tục được tái tạo: tế bào huỷ xương phá xương cũ, tế bào tạo xương xây xương mới. Khối xương đạt đỉnh ở tuổi 25–30, sau đó giảm dần. Sau mãn kinh, thiếu estrogen làm huỷ xương tăng mạnh, mất 2–3% khối xương mỗi năm trong 5–10 năm đầu. Vì vậy xây dựng khối xương đỉnh tối đa khi còn trẻ là cách phòng ngừa tốt nhất.',
+  sy: ['Không triệu chứng cho đến khi gãy xương.', 'Giảm chiều cao trên 3 cm, gù lưng, đau lưng do xẹp đốt sống.'],
+  dx: ['Đo mật độ xương DEXA: T-score từ -2,5 trở xuống là loãng xương.', 'Nên đo cho phụ nữ từ 65 tuổi, nam từ 70 tuổi, hoặc sớm hơn nếu có yếu tố nguy cơ.'],
+  ho: ['Tập chịu lực (đi bộ, leo cầu thang, khiêu vũ) và tập kháng lực 2–3 lần/tuần.', 'Phòng ngã: nhà đủ sáng, sàn khô, có tay vịn nhà tắm, dép chống trơn, kiểm tra thị lực, rà soát thuốc gây chóng mặt.', 'Phơi nắng sáng 15–20 phút (trước 9 giờ hoặc sau 16 giờ), để lộ tay chân.'],
+  md: ['Bổ sung canxi và vitamin D nếu chế độ ăn không đủ, theo tư vấn.', 'Thuốc chống loãng xương (bisphosphonat, denosumab...) theo chỉ định khi đã chẩn đoán.'],
+  er: ['Ngã rồi đau háng, không đứng dậy được, chân ngắn và xoay ngoài (gãy cổ xương đùi).'],
+  dr: ['Phụ nữ sau mãn kinh có yếu tố nguy cơ; người dùng corticoid kéo dài; đã từng gãy xương do chấn thương nhẹ.'],
+  pv: ['Tối đa hoá khối xương khi còn trẻ: đủ canxi, vận động, ra nắng.', 'Không hút thuốc, hạn chế rượu, cà phê vừa phải.'],
+  nu: ['Canxi khuyến nghị: người lớn 1.000 mg/ngày; phụ nữ trên 50 tuổi và nam trên 70 tuổi 1.200 mg/ngày.', 'Nguồn canxi: sữa và chế phẩm (1 cốc sữa 250 ml khoảng 300 mg), sữa chua, phô mai, cá nhỏ ăn cả xương, tôm tép, đậu phụ, rau xanh đậm (cải xoăn, cải làn, rau ngót), vừng.', 'Vitamin D: 600–800 IU/ngày; nguồn: nắng, cá béo, lòng đỏ trứng, sữa tăng cường.', 'Đủ đạm (1–1,2 g/kg/ngày ở người cao tuổi), vitamin K, magie.', 'Hạn chế muối, nước ngọt có ga cola, rượu.']
+},
+{
+  id: 'viem-khop-dang-thap', n: 'Viêm khớp dạng thấp', en: 'rheumatoid arthritis, thấp khớp', c: 'xuong', a: 'l',
+  s: 'Bệnh tự miễn mạn tính gây viêm nhiều khớp nhỏ đối xứng, hay gặp ở nữ 30–50 tuổi. Điều trị sớm bằng thuốc chống thấp làm thay đổi tiến triển bệnh trong "cửa sổ vàng" 3–6 tháng đầu giúp ngăn biến dạng khớp.',
+  ca: ['Tự miễn; di truyền (HLA-DR4), hút thuốc lá, nữ giới, nhiễm trùng, bệnh nha chu.'],
+  me: 'Hệ miễn dịch tấn công màng hoạt dịch khớp, làm màng này dày lên thành màng máu (pannus), tiết men phá huỷ sụn và xương, gây bào mòn, biến dạng khớp. Viêm toàn thân còn ảnh hưởng tim mạch, phổi, mắt.',
+  sy: ['Sưng đau nhiều khớp nhỏ đối xứng hai bên: khớp ngón tay, cổ tay, bàn chân.', 'Cứng khớp buổi sáng trên 1 giờ.', 'Mệt, sốt nhẹ, sụt cân; muộn: ngón tay lệch hình gió thổi.'],
+  ho: ['Tập vận động khớp nhẹ nhàng hằng ngày; chườm ấm buổi sáng.', 'Bỏ thuốc lá; giữ cân nặng hợp lý.', 'Dùng thuốc đều, khám định kỳ để theo dõi tác dụng phụ.'],
+  md: ['Thuốc chống thấp khớp làm thay đổi bệnh (methotrexat là nền tảng), thuốc sinh học theo chuyên khoa.', 'Corticoid liều thấp ngắn hạn khi cần; không tự dùng kéo dài.', 'Bổ sung axit folic khi dùng methotrexat theo đơn.'],
+  er: ['Sốt cao, khó thở, ho khi đang dùng thuốc ức chế miễn dịch.'],
+  dr: ['Sưng đau từ 3 khớp trở lên, cứng khớp sáng trên 30 phút kéo dài trên 6 tuần: khám chuyên khoa cơ xương khớp sớm.'],
+  pv: ['Không hút thuốc, chăm sóc răng lợi.'],
+  nu: ['Chế độ ăn Địa Trung Hải, cá béo 2–3 lần/tuần, rau quả.', 'Đủ canxi, vitamin D (đặc biệt khi dùng corticoid).', 'Hạn chế rượu khi dùng methotrexat.']
+},
+{
+  id: 'bong-gan', n: 'Bong gân – Căng cơ', en: 'sprain, strain, lật cổ chân, trẹo chân', c: 'xuong', a: 'tl',
+  s: 'Tổn thương dây chằng (bong gân) hoặc cơ, gân (căng cơ) do vận động quá mức. Hay gặp nhất là lật cổ chân. Xử trí đúng trong 48 giờ đầu giúp hồi phục nhanh.',
+  ca: ['Lật cổ chân khi chạy nhảy, đi giày cao gót, mặt đất gồ ghề; chơi thể thao không khởi động.'],
+  me: 'Dây chằng bị kéo giãn hoặc rách một phần, toàn phần; mạch máu nhỏ vỡ gây bầm tím, phản ứng viêm gây sưng đau.',
+  sy: ['Đau, sưng, bầm tím quanh khớp, hạn chế vận động, đi lại đau.'],
+  ho: [
+    'Nguyên tắc PRICE trong 48–72 giờ đầu: Bảo vệ (Protect) – Nghỉ ngơi (Rest) – Chườm lạnh (Ice) 15–20 phút mỗi 2–3 giờ, chườm qua khăn, không áp đá trực tiếp – Băng ép (Compression) vừa phải bằng băng chun – Kê cao (Elevation) chân cao hơn tim.',
+    'Không chườm nóng, xoa bóp mạnh, bóp rượu, dầu nóng trong 48–72 giờ đầu (làm tăng sưng và chảy máu).',
+    'Sau 2–3 ngày: tập vận động nhẹ nhàng trong giới hạn không đau, tăng dần; tập thăng bằng để phòng tái phát.'
+  ],
+  md: ['Paracetamol hoặc NSAID bôi, uống ngắn ngày.'],
+  er: ['Biến dạng chi, đau dữ dội, không thể chịu lực đi được 4 bước, ấn đau chói vào xương (nghi gãy xương).', 'Tê bì, lạnh, tím bàn chân.'],
+  dr: ['Không cải thiện sau 5–7 ngày, khớp lỏng lẻo, lật đi lật lại nhiều lần (đứt dây chằng).'],
+  pv: ['Khởi động kỹ, giày phù hợp, tập thăng bằng, tăng sức cơ quanh khớp.'],
+  nu: ['Đủ đạm, vitamin C giúp lành dây chằng.']
+},
+{
+  id: 'dau-tang-truong', n: 'Đau tăng trưởng ở trẻ', en: 'growing pains, đau chân về đêm ở trẻ', c: 'xuong', a: 't',
+  s: 'Đau chân lành tính ở trẻ 3–12 tuổi, xuất hiện chiều tối hoặc đêm, sáng hôm sau hết hẳn. Là chẩn đoán loại trừ khi không có dấu hiệu bất thường.',
+  ca: ['Chưa rõ; liên quan vận động nhiều trong ngày, ngưỡng đau thấp, có thể thiếu vitamin D.'],
+  me: 'Không liên quan trực tiếp đến tốc độ lớn của xương; có thể do mỏi cơ sau vận động.',
+  sy: ['Đau cả hai chân, ở bắp chân, đùi, khoeo; không ở khớp.', 'Xảy ra chiều tối, đêm; sáng dậy trẻ đi lại chạy nhảy bình thường.', 'Không sưng, đỏ, không sốt, không khập khiễng.'],
+  ho: ['Xoa bóp nhẹ, chườm ấm, ôm ấp trấn an.', 'Kéo giãn cơ bắp chân, đùi trước khi ngủ.'],
+  md: ['Paracetamol hoặc ibuprofen nếu đau nhiều.'],
+  er: ['Đau kèm sốt, khớp sưng nóng đỏ, trẻ không chịu đi.'],
+  dr: ['Đau một bên, đau cả ban ngày, khập khiễng, sưng khớp, sụt cân, xanh xao, bầm tím bất thường, đau đánh thức trẻ dậy mỗi đêm (cần loại trừ viêm khớp, u xương, bệnh máu).'],
+  pv: [],
+  nu: ['Đủ canxi, vitamin D, magie (sữa, sữa chua, cá, rau xanh, đậu, hạt); cho trẻ ra nắng.']
+},
+{
+  id: 'coi-xuong', n: 'Còi xương do thiếu vitamin D', en: 'rickets, thiếu vitamin D, ra mồ hôi trộm', c: 'xuong', a: 't',
+  s: 'Rối loạn khoáng hoá xương ở trẻ đang lớn do thiếu vitamin D, canxi. Các dấu hiệu như ra mồ hôi trộm, rụng tóc vành khăn không đặc hiệu, không nên tự chẩn đoán.',
+  ca: ['Ít ra nắng, bú mẹ hoàn toàn không bổ sung vitamin D, da sẫm màu, sinh non.', 'Chế độ ăn thiếu canxi; bệnh gan, thận, kém hấp thu.'],
+  me: 'Vitamin D giúp ruột hấp thu canxi, phospho. Thiếu vitamin D làm xương mới tạo không được khoáng hoá, mềm và biến dạng dưới sức nặng cơ thể.',
+  sy: ['Chậm mọc răng, thóp chậm kín, chậm biết đi.', 'Biến dạng xương: chân vòng kiềng hoặc chữ X, chuỗi hạt sườn, bướu trán, cổ tay to.', 'Ra mồ hôi trộm, rụng tóc vành khăn, quấy khóc là dấu hiệu không đặc hiệu, gặp ở nhiều trẻ bình thường.'],
+  ho: ['Cho trẻ ra nắng sáng hợp lý; không phơi nắng gắt.'],
+  md: ['Trẻ bú mẹ hoàn toàn hoặc một phần: bổ sung vitamin D 400 IU/ngày từ những ngày đầu sau sinh đến khi trẻ uống đủ khoảng 1 lít sữa công thức/ngày (theo Viện Hàn lâm Nhi khoa Hoa Kỳ).', 'Liều điều trị còi xương do bác sĩ chỉ định; không tự dùng vitamin D liều cao kéo dài (ngộ độc).'],
+  er: ['Co giật, run cơ, co thắt thanh quản ở trẻ nhỏ (hạ canxi máu).'],
+  dr: ['Biến dạng xương, chậm biết đi, chậm lớn.'],
+  pv: ['Bổ sung vitamin D cho trẻ bú mẹ, cho trẻ vận động ngoài trời, chế độ ăn đủ canxi.'],
+  nu: ['Thực phẩm giàu vitamin D: cá béo (hồi, thu, trích), lòng đỏ trứng, gan, sữa tăng cường.', 'Canxi: sữa, sữa chua, phô mai, tôm cua, cá nhỏ, đậu phụ, rau xanh.']
+},
+{
+  id: 'viem-quanh-khop-vai', n: 'Viêm quanh khớp vai', en: 'frozen shoulder, đông cứng khớp vai, viêm gân chóp xoay', c: 'xuong', a: 'l',
+  s: 'Đau và hạn chế vận động khớp vai do viêm gân, bao khớp. Hay gặp ở người 40–60 tuổi, người đái tháo đường. Đông cứng khớp vai có thể kéo dài 1–2 năm nhưng thường hồi phục.',
+  ca: ['Viêm gân chóp xoay do vận động lặp lại tay trên cao (sơn, phơi đồ, cầu lông).', 'Đông cứng khớp vai: tự phát, đái tháo đường, bất động vai lâu sau chấn thương.'],
+  me: 'Bao khớp vai viêm, dày và co rút, làm giảm thể tích khớp, hạn chế mọi hướng vận động. Gân chóp xoay bị chèn ép dưới mỏm cùng vai khi giơ tay gây viêm, đau.',
+  sy: ['Đau vai, đau tăng về đêm, khi nằm nghiêng bên đau.', 'Khó giơ tay chải tóc, mặc áo, với ra sau lưng.'],
+  ho: ['Tập vận động vai nhẹ nhàng hằng ngày (bài tập con lắc, leo tường bằng ngón tay); không bất động hoàn toàn.', 'Chườm ấm trước khi tập, chườm lạnh khi đau sau tập.'],
+  md: ['Giảm đau, NSAID ngắn ngày; tiêm corticoid tại chỗ, vật lý trị liệu theo chỉ định.'],
+  er: ['Đau vai trái kèm đau ngực, khó thở, vã mồ hôi (loại trừ nhồi máu cơ tim).'],
+  dr: ['Đau trên 2 tuần, mất vận động vai, yếu tay sau chấn thương (rách gân).'],
+  pv: ['Khởi động khi chơi thể thao, tránh động tác lặp lại tay trên cao kéo dài; kiểm soát đường huyết.'],
+  nu: ['Chế độ ăn chống viêm, kiểm soát đường huyết ở người đái tháo đường.']
+}
+]);

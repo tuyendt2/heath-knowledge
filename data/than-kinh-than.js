@@ -1,0 +1,107 @@
+HK.add([
+{
+  id: 'dau-dau-migraine', n: 'Đau đầu – Đau nửa đầu (Migraine)', en: 'headache, migraine, đau đầu căng thẳng', c: 'than-kinh', a: 'tl',
+  s: 'Đau đầu căng thẳng (phổ biến nhất) và migraine (đau nửa đầu, 10–15% dân số, nữ nhiều gấp 3 lần nam) là các đau đầu nguyên phát lành tính. Cần nhận biết những dấu hiệu đau đầu nguy hiểm do nguyên nhân thứ phát.',
+  ca: ['Đau đầu căng thẳng: căng thẳng, thiếu ngủ, tư thế xấu, mỏi mắt, bỏ bữa.', 'Migraine: di truyền; yếu tố khởi phát: thiếu ngủ hoặc ngủ quá nhiều, căng thẳng, kinh nguyệt, đói, mất nước, ánh sáng chói, mùi mạnh, rượu vang, phô mai ủ lâu, sôcôla, bột ngọt (ở một số người), thay đổi thời tiết.', 'Lạm dụng thuốc giảm đau trên 10–15 ngày/tháng gây đau đầu do lạm dụng thuốc.'],
+  me: 'Migraine là rối loạn của não: hoạt hoá hệ thần kinh sinh ba – mạch máu, giải phóng peptid CGRP gây viêm vô khuẩn và giãn mạch màng não, tạo cơn đau theo nhịp mạch. Tiền triệu (aura) do sóng ức chế lan toả trên vỏ não. Thuốc mới nhắm vào CGRP để phòng cơn.',
+  sy: ['Đau đầu căng thẳng: đau như bó chặt hai bên, mức độ nhẹ – vừa, không buồn nôn, vẫn sinh hoạt được.', 'Migraine: đau một bên theo nhịp đập, vừa – nặng, tăng khi vận động, kèm buồn nôn, sợ ánh sáng, sợ tiếng động, kéo dài 4–72 giờ; 1/3 có tiền triệu nhìn thấy chớp sáng, điểm mù, tê tay trước cơn.', 'Trẻ em: cơn ngắn hơn, đau hai bên trán, có thể đau bụng, nôn.'],
+  ho: ['Nghỉ trong phòng tối, yên tĩnh; chườm lạnh trán hoặc chườm ấm gáy.', 'Dùng thuốc giảm đau sớm ngay khi bắt đầu cơn.', 'Ghi nhật ký đau đầu để tìm yếu tố khởi phát.', 'Ngủ đúng giờ, ăn đúng bữa, uống đủ nước, vận động đều, giảm caffeine dần.'],
+  md: ['Paracetamol, ibuprofen, aspirin (người lớn) cho cơn nhẹ – vừa; nhóm triptan cho migraine theo đơn.', 'Không dùng thuốc giảm đau quá 2–3 ngày/tuần.', 'Migraine từ 4 cơn/tháng: bác sĩ có thể kê thuốc dự phòng.'],
+  er: ['Đau đầu dữ dội đột ngột, đạt đỉnh trong 1 phút như sét đánh (nghi xuất huyết dưới nhện).', 'Đau đầu kèm sốt, cứng cổ, phát ban, nôn vọt, lơ mơ (nghi viêm màng não).', 'Đau đầu kèm yếu liệt, méo miệng, nói khó, nhìn đôi, co giật.', 'Đau đầu sau chấn thương đầu, nhất là người dùng thuốc chống đông.'],
+  dr: ['Đau đầu mới xuất hiện ở người trên 50 tuổi.', 'Đau ngày càng tăng, đánh thức khi ngủ, nặng hơn buổi sáng kèm nôn.', 'Thay đổi tính chất đau đầu quen thuộc; trẻ đau đầu thường xuyên.', 'Phụ nữ mang thai sau 20 tuần đau đầu kèm phù, nhìn mờ (tiền sản giật).'],
+  pv: ['Ngủ đủ, ăn đúng giờ, quản lý căng thẳng, kiểm tra thị lực, nghỉ màn hình.'],
+  nu: ['Không bỏ bữa, uống 1,5–2 lít nước/ngày.', 'Thực phẩm giàu magie (rau xanh đậm, hạt, đậu, chuối) và vitamin B2 có thể giúp giảm tần suất migraine.', 'Ghi nhận và tránh thực phẩm khởi phát của riêng bạn.']
+},
+{
+  id: 'chong-mat-bppv', n: 'Chóng mặt – Rối loạn tiền đình', en: 'vertigo, BPPV, chóng mặt tư thế, rối loạn tiền đình', c: 'than-kinh', a: 'l',
+  s: 'Chóng mặt thật sự là cảm giác mọi vật quay tròn. Nguyên nhân hay gặp nhất là chóng mặt tư thế kịch phát lành tính (BPPV): cơn ngắn khi xoay đầu, chữa khỏi bằng nghiệm pháp đặt lại sỏi tai. "Thiểu năng tuần hoàn não" không phải là chẩn đoán chuẩn.',
+  ca: ['BPPV: sỏi tai (tinh thể canxi) lạc vào ống bán khuyên, hay gặp ở người lớn tuổi, sau chấn thương đầu.', 'Viêm dây thần kinh tiền đình (sau nhiễm virus), bệnh Ménière.', 'Nguyên nhân trung ương nguy hiểm: đột quỵ tiểu não, thân não.'],
+  me: 'Tai trong có các ống bán khuyên chứa dịch, cảm nhận chuyển động xoay. Khi sỏi tai lạc vào ống, mỗi lần xoay đầu sỏi di chuyển làm dịch chuyển động bất thường, gửi tín hiệu sai rằng đầu đang quay.',
+  sy: ['BPPV: chóng mặt quay dữ dội dưới 1 phút khi nằm xuống, trở mình, ngẩng đầu, cúi xuống; buồn nôn.', 'Viêm thần kinh tiền đình: chóng mặt liên tục nhiều ngày, nôn, không nghe kém.', 'Ménière: cơn chóng mặt vài giờ kèm ù tai, nghe kém, đầy tai.'],
+  ho: ['Khi có cơn: ngồi hoặc nằm yên, nhắm mắt hoặc nhìn cố định một điểm.', 'Đứng dậy từ từ, tránh ngã; có người đi kèm.', 'Không lái xe, leo cao khi đang chóng mặt.', 'BPPV: nghiệm pháp Epley do bác sĩ thực hiện hoặc hướng dẫn tự tập; bài tập Brandt-Daroff.'],
+  md: ['Thuốc chống chóng mặt (betahistin, thuốc kháng histamin) chỉ dùng ngắn ngày; dùng lâu làm chậm quá trình bù trừ tiền đình.'],
+  er: ['Chóng mặt kèm nói khó, nhìn đôi, yếu tê tay chân, méo miệng, đi không vững dù ngồi được, đau đầu dữ dội: nghi đột quỵ, gọi 115.', 'Chóng mặt kèm đau ngực, hồi hộp, ngất.'],
+  dr: ['Chóng mặt tái diễn, kèm nghe kém, ù tai.', 'Người cao tuổi chóng mặt lần đầu, người có nhiều yếu tố nguy cơ tim mạch.'],
+  pv: ['Kiểm soát huyết áp, đường huyết; uống đủ nước; đứng dậy từ từ.'],
+  nu: ['Ménière: giảm muối (dưới 2 g natri/ngày), hạn chế caffeine, rượu.', 'Uống đủ nước, không bỏ bữa để tránh hạ đường huyết.']
+},
+{
+  id: 'mat-ngu', n: 'Mất ngủ', en: 'insomnia, khó ngủ', c: 'than-kinh', a: 'l',
+  s: 'Khó vào giấc, hay thức giấc hoặc dậy quá sớm, ít nhất 3 đêm/tuần, kéo dài trên 3 tháng là mất ngủ mạn tính. Liệu pháp nhận thức hành vi cho mất ngủ (CBT-I) là điều trị đầu tay, hiệu quả lâu dài hơn thuốc ngủ.',
+  ca: ['Căng thẳng, lo âu, trầm cảm.', 'Thói quen: dùng điện thoại trên giường, ngủ ngày nhiều, giờ giấc thất thường, caffeine sau 14 giờ, rượu.', 'Bệnh lý: đau mạn tính, trào ngược, tiểu đêm, ngưng thở khi ngủ, hội chứng chân không yên, cường giáp, mãn kinh.'],
+  me: 'Giấc ngủ được điều hoà bởi đồng hồ sinh học (nhịp ngày đêm, melatonin tiết khi tối) và áp lực ngủ (adenosin tích luỹ khi thức). Ánh sáng xanh từ màn hình ức chế melatonin; caffeine chặn thụ thể adenosin. Lo lắng về giấc ngủ làm não tăng tỉnh táo trên giường, tạo phản xạ có điều kiện giường = thức.',
+  sy: ['Khó ngủ, ngủ không sâu, mệt mỏi ban ngày, kém tập trung, cáu gắt.'],
+  ho: ['Đi ngủ và thức dậy cùng giờ mỗi ngày, kể cả cuối tuần.', 'Chỉ lên giường khi buồn ngủ; nếu không ngủ được sau 20 phút, ra khỏi giường làm việc nhẹ nhàng trong ánh sáng mờ rồi quay lại.', 'Giường chỉ để ngủ; không dùng điện thoại, xem tivi trên giường; tắt màn hình 1 giờ trước khi ngủ.', 'Phòng tối, yên tĩnh, mát (24–26°C).', 'Ra ánh sáng tự nhiên buổi sáng; vận động ban ngày (không vận động mạnh 2–3 giờ trước ngủ).', 'Không ngủ trưa quá 30 phút.'],
+  md: ['Thuốc ngủ chỉ dùng ngắn ngày theo đơn; dùng lâu gây lệ thuộc, té ngã ở người già.', 'Melatonin có thể hỗ trợ lệch múi giờ, rối loạn nhịp ngủ.'],
+  er: ['Có ý nghĩ tự tử hoặc tự làm hại bản thân.'],
+  dr: ['Mất ngủ trên 1 tháng ảnh hưởng sinh hoạt.', 'Ngáy to, ngưng thở khi ngủ (người nhà phát hiện), buồn ngủ ban ngày nhiều.', 'Buồn chán, mất hứng thú kéo dài.'],
+  pv: ['Vệ sinh giấc ngủ tốt, giảm căng thẳng.'],
+  nu: ['Không uống cà phê, trà đặc, nước tăng lực sau 14 giờ.', 'Không ăn quá no hoặc quá đói trước khi ngủ; bữa tối trước khi ngủ 2–3 giờ.', 'Hạn chế rượu: giúp dễ ngủ nhưng làm giấc ngủ chập chờn nửa đêm sau.', 'Một cốc sữa ấm, chuối, hạnh nhân có thể giúp thư giãn.']
+},
+{
+  id: 'lo-au-tram-cam', n: 'Lo âu – Trầm cảm', en: 'anxiety, depression, căng thẳng, stress', c: 'than-kinh', a: 'tl',
+  s: 'Rối loạn tâm thần phổ biến, có thể chữa được bằng trị liệu tâm lý và thuốc. Trầm cảm không phải yếu đuối hay lười biếng; tìm kiếm giúp đỡ sớm giúp hồi phục nhanh.',
+  ca: ['Kết hợp yếu tố sinh học (di truyền, mất cân bằng chất dẫn truyền thần kinh), tâm lý (căng thẳng kéo dài, sang chấn), xã hội (cô đơn, mâu thuẫn, mất việc).', 'Bệnh mạn tính, sau sinh, mãn kinh, lạm dụng rượu và chất.'],
+  me: 'Căng thẳng kéo dài làm trục hạ đồi – tuyến yên – thượng thận hoạt động quá mức, tăng cortisol, ảnh hưởng vùng hồi hải mã và vỏ não trước trán, nơi điều hoà cảm xúc. Các hệ serotonin, noradrenalin, dopamin bị rối loạn.',
+  sy: ['Trầm cảm: buồn chán, mất hứng thú với mọi việc kéo dài trên 2 tuần; mệt, mất ngủ hoặc ngủ nhiều, ăn kém hoặc ăn nhiều, cảm giác vô dụng, tội lỗi, khó tập trung, ý nghĩ về cái chết.', 'Lo âu: lo lắng quá mức khó kiểm soát, bồn chồn, căng cơ, hồi hộp, khó thở, mất ngủ; cơn hoảng loạn: tim đập mạnh, khó thở, sợ chết, kéo dài 10–20 phút.', 'Trẻ em và thanh thiếu niên: cáu gắt, thu mình, học sa sút, đau bụng, đau đầu không rõ nguyên nhân.'],
+  ho: ['Chia sẻ với người tin cậy; duy trì kết nối xã hội.', 'Vận động 30 phút/ngày (hiệu quả tương đương liệu pháp nhẹ cho trầm cảm nhẹ).', 'Ngủ đúng giờ, ra ánh nắng, hạn chế rượu, cà phê.', 'Kỹ thuật thở chậm: hít vào 4 giây, giữ 4 giây, thở ra 6 giây, lặp lại 5 phút.', 'Chia việc thành bước nhỏ, đặt mục tiêu khả thi mỗi ngày.'],
+  md: ['Thuốc chống trầm cảm (nhóm SSRI) cần 2–6 tuần mới có tác dụng, dùng ít nhất 6–12 tháng, không tự ngừng đột ngột.', 'Thuốc an thần nhóm benzodiazepin chỉ dùng ngắn hạn (nguy cơ lệ thuộc).'],
+  er: ['Có ý định hoặc kế hoạch tự tử, tự làm hại bản thân: không để người đó ở một mình, cất giấu vật nguy hiểm, đưa đến cơ sở y tế gần nhất hoặc gọi 115.'],
+  dr: ['Buồn chán, lo âu kéo dài trên 2 tuần ảnh hưởng học tập, công việc, quan hệ.', 'Mẹ sau sinh buồn bã, khóc nhiều, không muốn chăm con, có ý nghĩ làm hại bản thân hoặc con.'],
+  pv: ['Ngủ đủ, vận động, kết nối, giới hạn mạng xã hội, học kỹ năng quản lý căng thẳng.'],
+  nu: ['Chế độ ăn kiểu Địa Trung Hải liên quan đến giảm nguy cơ trầm cảm: rau quả, cá, đậu, hạt, ngũ cốc nguyên hạt.', 'Cá béo (omega-3), thực phẩm giàu folate, vitamin B12, vitamin D.', 'Hạn chế đồ ngọt, đồ chế biến sẵn, rượu.']
+},
+{
+  id: 'dong-kinh', n: 'Động kinh', en: 'epilepsy, co giật', c: 'than-kinh', a: 'tl',
+  s: 'Bệnh lý của não gây các cơn co giật tái diễn không do sốt hay nguyên nhân cấp tính. Khoảng 70% kiểm soát tốt bằng thuốc; người bệnh có thể học tập, làm việc bình thường.',
+  ca: ['Di truyền, tổn thương não (ngạt khi sinh, chấn thương, viêm não, đột quỵ, u não), dị tật não; nhiều trường hợp không rõ nguyên nhân.', 'Yếu tố gây cơn: quên thuốc, thiếu ngủ, rượu, ánh sáng nhấp nháy, sốt.'],
+  me: 'Một nhóm tế bào thần kinh phóng điện quá mức và đồng bộ bất thường. Biểu hiện tuỳ vùng não liên quan: co giật toàn thân, vắng ý thức, cử động bất thường một phần cơ thể.',
+  sy: ['Co giật toàn thân: mất ý thức, cứng người rồi giật nhịp nhàng, sùi bọt mép, có thể cắn lưỡi, tiểu không tự chủ, sau cơn ngủ lịm, lú lẫn.', 'Cơn vắng ý thức (trẻ em): ngưng hoạt động, nhìn chằm chằm vài giây, nhiều lần/ngày.'],
+  ho: ['Khi có cơn: giữ bình tĩnh, bấm giờ; đặt nằm nghiêng an toàn, kê đầu bằng vật mềm, dọn vật cứng nhọn xung quanh, nới lỏng cổ áo.', 'Không cho bất cứ thứ gì vào miệng (không cạy răng, không nhét đũa, khăn), không ghì giữ chân tay, không cho uống nước, thuốc khi chưa tỉnh hẳn.', 'Ở bên cạnh đến khi tỉnh hoàn toàn.', 'Uống thuốc đều đặn, đúng giờ; ngủ đủ; tránh bơi một mình, leo cao.'],
+  md: ['Thuốc chống động kinh theo đơn chuyên khoa; không tự ngừng (có thể gây cơn liên tục nguy hiểm).', 'Phụ nữ tuổi sinh đẻ cần tư vấn trước khi mang thai (một số thuốc như valproat gây dị tật thai); bổ sung axit folic.'],
+  er: ['Cơn kéo dài trên 5 phút, hoặc các cơn nối tiếp không tỉnh giữa các cơn: gọi 115.', 'Cơn co giật đầu tiên trong đời.', 'Co giật dưới nước, bị thương, khó thở sau cơn, mang thai.'],
+  dr: ['Cơn tăng tần suất, tác dụng phụ của thuốc.'],
+  pv: ['Uống thuốc đúng, ngủ đủ, tránh rượu, quản lý căng thẳng.'],
+  nu: ['Chế độ ăn cân đối; chế độ ăn sinh ceton chỉ áp dụng dưới sự giám sát y tế cho động kinh kháng thuốc.']
+},
+// ---------- THẬN – TIẾT NIỆU ----------
+{
+  id: 'nhiem-trung-tieu', n: 'Nhiễm trùng đường tiết niệu', en: 'urinary tract infection, UTI, viêm bàng quang, viêm đường tiết niệu', c: 'than', a: 'tl',
+  s: 'Nhiễm khuẩn bàng quang (viêm bàng quang) hoặc thận (viêm thận bể thận). Phụ nữ bị nhiều gấp 30 lần nam do niệu đạo ngắn: 50% phụ nữ bị ít nhất một lần trong đời. Ở trẻ nhỏ, nhiễm trùng tiểu thường chỉ biểu hiện bằng sốt.',
+  ca: ['Vi khuẩn E. coli từ vùng hậu môn (80–90%).', 'Phụ nữ: quan hệ tình dục, lau từ sau ra trước, nhịn tiểu, uống ít nước, dùng chất diệt tinh trùng, mãn kinh, mang thai.', 'Trẻ em: hẹp bao quy đầu, trào ngược bàng quang niệu quản, táo bón, vệ sinh không đúng.', 'Nam lớn tuổi: phì đại tuyến tiền liệt; sỏi tiết niệu, đặt ống thông tiểu, đái tháo đường.'],
+  me: 'Vi khuẩn từ hậu môn đi lên niệu đạo, bám vào thành bàng quang nhờ các lông bám (fimbriae) và nhân lên gây viêm. Dòng nước tiểu là cơ chế rửa trôi tự nhiên; uống ít nước, nhịn tiểu làm vi khuẩn có thời gian bám dính. Nếu lên đến thận gây viêm thận bể thận với sốt cao, có thể gây nhiễm khuẩn huyết và sẹo thận ở trẻ.',
+  sy: ['Viêm bàng quang: tiểu buốt, tiểu rắt, tiểu gấp, đau bụng dưới, nước tiểu đục, mùi hôi, có thể có máu.', 'Viêm thận bể thận: sốt cao, rét run, đau lưng một bên (hông lưng), buồn nôn, nôn.', 'Trẻ nhỏ: sốt không rõ nguyên nhân, quấy khóc, bỏ bú, nôn, chậm tăng cân; trẻ lớn có thể đái dầm trở lại.', 'Người già: lú lẫn, mệt, ngã.'],
+  ho: ['Uống nhiều nước (2–2,5 lít/ngày nếu không có bệnh tim thận hạn chế nước).', 'Không nhịn tiểu, đi tiểu sau quan hệ tình dục.', 'Lau từ trước ra sau; dạy bé gái điều này.', 'Chườm ấm bụng dưới giảm đau.'],
+  md: ['Kháng sinh theo đơn, uống đủ liều (3–7 ngày viêm bàng quang không biến chứng; dài hơn với viêm thận, nam giới, trẻ em).', 'Không tự dùng kháng sinh nhiều lần khi tái phát; cần cấy nước tiểu.', 'Nước ép nam việt quất (cranberry) bằng chứng phòng ngừa còn hạn chế.'],
+  er: ['Sốt cao rét run, đau hông lưng, nôn không uống được thuốc.', 'Lơ mơ, tụt huyết áp, thở nhanh (nhiễm khuẩn huyết).', 'Bí tiểu.'],
+  dr: ['Mọi trẻ sốt không rõ nguyên nhân trên 24–48 giờ (nhất là dưới 2 tuổi) cần xét nghiệm nước tiểu.', 'Nam giới, phụ nữ mang thai có triệu chứng tiết niệu.', 'Tái phát từ 2 lần/6 tháng hoặc 3 lần/năm.', 'Tiểu máu.'],
+  pv: ['Uống đủ nước, không nhịn tiểu, vệ sinh đúng cách, mặc quần lót cotton, tránh thụt rửa âm đạo.', 'Trẻ em: điều trị táo bón, thay tã thường xuyên.'],
+  nu: ['Nước lọc là tốt nhất; nước tiểu nên có màu vàng nhạt.', 'Hạn chế cà phê, rượu, đồ uống có ga khi đang viêm (kích thích bàng quang).']
+},
+{
+  id: 'soi-than', n: 'Sỏi thận – Sỏi tiết niệu', en: 'kidney stone, sỏi niệu quản, cơn đau quặn thận', c: 'than', a: 'l',
+  s: 'Tinh thể khoáng chất kết tụ trong thận. Việt Nam nằm trong vành đai sỏi do khí hậu nóng, ra nhiều mồ hôi. Sỏi dưới 5 mm thường tự trôi ra; uống đủ nước là phòng ngừa quan trọng nhất (sỏi tái phát 50% sau 5–10 năm).',
+  ca: ['Uống ít nước, ra nhiều mồ hôi (khí hậu nóng, lao động ngoài trời).', 'Chế độ ăn nhiều muối, nhiều đạm động vật, ít canxi (ăn ít canxi làm tăng hấp thu oxalat), nhiều oxalat, đồ uống có đường fructose.', 'Béo phì, đái tháo đường, gút (sỏi urat), nhiễm trùng tiểu (sỏi san hô), di truyền.'],
+  me: 'Khi nước tiểu cô đặc, các chất như canxi oxalat (khoảng 80% sỏi), axit uric quá bão hoà sẽ kết tinh, các tinh thể bám dính và lớn dần. Khi sỏi rơi xuống niệu quản gây tắc nghẽn, áp lực trong thận tăng đột ngột và niệu quản co thắt mạnh, gây cơn đau quặn thận dữ dội.',
+  sy: ['Cơn đau quặn thận: đau dữ dội từng cơn vùng hông lưng, lan xuống bụng dưới, bẹn, bộ phận sinh dục; người bệnh vật vã, không tìm được tư thế dễ chịu.', 'Buồn nôn, nôn, tiểu máu, tiểu buốt, tiểu rắt khi sỏi gần bàng quang.', 'Sỏi thận không di chuyển có thể không triệu chứng, phát hiện qua siêu âm.'],
+  ho: ['Uống 2,5–3 lít nước/ngày để đạt 2–2,5 lít nước tiểu/ngày; nước tiểu trong hoặc vàng nhạt.', 'Chườm ấm vùng đau.', 'Lọc nước tiểu qua rây để giữ lại sỏi đã ra, mang đi phân tích thành phần.'],
+  md: ['Giảm đau (NSAID theo đơn), thuốc giãn niệu quản (tamsulosin) giúp tống sỏi niệu quản nhỏ.', 'Tán sỏi ngoài cơ thể, nội soi tán sỏi khi sỏi lớn hoặc gây tắc.', 'Không tự dùng các loại thuốc nam "tan sỏi" quảng cáo; bằng chứng không rõ ràng, có loại gây độc thận.'],
+  er: ['Đau quặn thận kèm sốt, rét run (tắc nghẽn có nhiễm trùng: cấp cứu).', 'Vô niệu, bí tiểu, đau không giảm với thuốc giảm đau, nôn liên tục.', 'Người chỉ có một thận bị đau quặn.'],
+  dr: ['Tiểu máu, đau hông lưng âm ỉ, siêu âm phát hiện sỏi.'],
+  pv: ['Uống đủ nước rải đều trong ngày, kể cả trước khi ngủ; uống nhiều hơn khi trời nóng, lao động, tập thể thao.'],
+  nu: ['Không kiêng canxi: ăn canxi từ thực phẩm (sữa, sữa chua) cùng bữa ăn giúp gắn oxalat trong ruột; tránh tự uống viên canxi liều cao không cần thiết.', 'Giảm muối dưới 5 g/ngày (muối làm tăng thải canxi qua nước tiểu).', 'Hạn chế thực phẩm giàu oxalat nếu sỏi canxi oxalat: rau bina, rau dền, đại hoàng, củ cải đường, sôcôla, các loại hạt, trà đặc.', 'Giảm đạm động vật (thịt đỏ, nội tạng, hải sản) nhất là sỏi urat.', 'Tăng citrat: chanh, cam (pha nước chanh không đường).', 'Tránh nước ngọt có ga, đồ uống có đường fructose.']
+},
+{
+  id: 'viem-cau-than', n: 'Viêm cầu thận cấp – Hội chứng thận hư ở trẻ', en: 'glomerulonephritis, nephrotic syndrome, phù, tiểu máu', c: 'than', a: 't',
+  s: 'Hai bệnh cầu thận hay gặp ở trẻ: viêm cầu thận cấp sau nhiễm liên cầu (phù, tiểu máu, tăng huyết áp) và hội chứng thận hư (phù toàn thân, tiểu đạm nhiều). Cần điều trị tại bệnh viện.',
+  ca: ['Viêm cầu thận cấp: 1–3 tuần sau viêm họng hoặc 3–6 tuần sau chốc lở do liên cầu nhóm A.', 'Hội chứng thận hư ở trẻ: thường là thể tổn thương tối thiểu, chưa rõ nguyên nhân, liên quan miễn dịch.'],
+  me: 'Phức hợp miễn dịch lắng đọng ở cầu thận gây viêm, làm hồng cầu và protein lọt vào nước tiểu, giảm lọc gây giữ muối nước (phù, tăng huyết áp). Thận hư: màng lọc cầu thận mất điện tích, protein (albumin) thoát nhiều qua nước tiểu, albumin máu giảm, dịch thoát ra mô gây phù toàn thân.',
+  sy: ['Viêm cầu thận: phù mí mắt buổi sáng, nước tiểu đỏ như nước rửa thịt hoặc màu coca, tiểu ít, đau đầu (tăng huyết áp).', 'Thận hư: phù mặt rồi phù toàn thân, bụng to, bìu hoặc âm hộ phù, nước tiểu nhiều bọt, tăng cân nhanh.'],
+  ho: ['Theo dõi cân nặng hằng ngày, lượng nước tiểu; ăn nhạt; uống thuốc theo đơn.'],
+  md: ['Hội chứng thận hư điều trị bằng corticoid kéo dài theo phác đồ; không tự ngừng thuốc.'],
+  er: ['Khó thở, đau đầu dữ dội, nhìn mờ, co giật, tiểu rất ít hoặc không tiểu.', 'Thận hư kèm sốt, đau bụng (viêm phúc mạc tiên phát).'],
+  dr: ['Phù mí mắt, nước tiểu đỏ hoặc nhiều bọt: khám ngay trong ngày.'],
+  pv: ['Điều trị đúng và đủ viêm họng, chốc lở do liên cầu.'],
+  nu: ['Ăn nhạt khi phù và tăng huyết áp; lượng nước theo chỉ dẫn bác sĩ.', 'Đạm vừa đủ theo tuổi; thận hư dùng corticoid cần đủ canxi, vitamin D, hạn chế đồ ngọt.']
+}
+]);

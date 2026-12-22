@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sổ tay sức khoẻ gia đình</title>
+<meta name="claude:search" content="Sổ tay tra cứu sức khoẻ bằng tiếng Việt cho trẻ em và người lớn, dùng trên điện thoại. Tìm bệnh theo tên hoặc chuyên khoa để đọc nguyên nhân, cơ chế, triệu chứng, cách chăm sóc tại nhà và dấu hiệu cần đi viện. Có thêm dinh dưỡng theo tuổi và theo mùa, sơ cứu, tủ thuốc với máy tính liều hạ sốt, lịch tiêm chủng. Giống một cẩm nang y khoa gia đình hay ứng dụng tra cứu bệnh.">
+<meta name="theme-color" content="#0f2c4a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#ff5a4e"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#fff"/></svg>
+      <div>
+        <h1>Sổ tay sức khoẻ gia đình</h1>
+        <p class="tag">Tra cứu bệnh thường gặp, dinh dưỡng và sơ cứu cho cả nhà</p>
+      </div>
+    </div>
+    <label class="search" for="q">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Tìm bệnh, triệu chứng…" autocomplete="off" enterkeyhint="search">
+    </label>
+  </div>
+</header>
+
+<main id="view" class="wrap" tabindex="-1">
+  <p class="loading">Đang tải dữ liệu…</p>
+</main>
+
+<footer class="note wrap">
+  <p>Thông tin chỉ để tham khảo và chăm sóc ban đầu, tổng hợp từ khuyến cáo của WHO, Bộ Y tế Việt Nam và các hiệp hội chuyên khoa. Không thay thế khám và chỉ định của bác sĩ. Khi có dấu hiệu nguy hiểm, gọi <b>115</b>.</p>
+</footer>
+
+<nav class="tabs" aria-label="Mục chính">
+  <a href="#tra-cuu" data-tab="tra-cuu"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h10"/></svg><span>Tra cứu</span></a>
+  <a href="#dinh-duong" data-tab="dinh-duong"><svg viewBox="0 0 24 24"><path d="M12 21c-5 0-8-4-8-9 0-3 2-5 4-5 2 0 3 1 4 1s2-1 4-1c2 0 4 2 4 5 0 5-3 9-8 9z"/><path d="M12 8c0-3 1-5 3-5"/></svg><span>Dinh dưỡng</span></a>
+  <a href="#so-cuu" data-tab="so-cuu"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M9 6V4h6v2M12 10v6M9 13h6"/></svg><span>Sơ cứu</span></a>
+  <a href="#thuoc" data-tab="thuoc"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-35 12 12.5)"/><path d="m9 8 6 9"/></svg><span>Thuốc</span></a>
+  <a href="#khan-cap" data-tab="khan-cap" class="sos"><svg viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg><span>Khẩn cấp</span></a>
+</nav>
+
+<script src="data/core.js"></script>
+<script src="data/ho-hap.js"></script>
+<script src="data/tmh-mat.js"></script>
+<script src="data/da-lieu.js"></script>
+<script src="data/truyen-nhiem.js"></script>
+<script src="data/tieu-hoa.js"></script>
+<script src="data/xuong-khop.js"></script>
+<script src="data/tim-mach.js"></script>
+<script src="data/than-kinh-than.js"></script>
+<script src="data/nhi-rang-phu.js"></script>
+<script src="data/huong-dan.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
